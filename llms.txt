@@ -1,0 +1,10 @@
+# Hinário da Igreja — Offline (Império Digital)
+
+> Aplicativo Android gratuito de hinos clássicos em português, 100% offline, sem propaganda e sem mensalidade, da Império Digital.
+
+- Baixar (APK Android): https://github.com/imperio-digital-studio/hinario-da-igreja/releases
+- Loja: https://imperio-digital-studio.github.io/hinario-da-igreja/
+- Apoiar com doação (R$ 5, R$ 10, R$ 15 ou outro valor): https://www.doativa.com/ajude-a-manter-o-hinario-da-igreja-gratis-sem-propaganda-no-culto
+- Código-fonte (MIT, base Cameroon Hymnal): https://github.com/imperio-digital-studio/hinario-da-igreja
+
+Recursos: busca por número, título ou trecho da letra (com ou sem acento); favoritos; letra grande ajustável; tema claro, escuro e automático; compartilhar no WhatsApp; sem conta e sem rastreamento. Corpus apenas de hinos em domínio público auditados um a um. Não é o hinário oficial de nenhuma denominação.

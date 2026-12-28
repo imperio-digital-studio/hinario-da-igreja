@@ -3,24 +3,18 @@ appId: br.com.imperiodigital.hinariodaigreja
 ---
 - launchApp:
     clearState: true
-- extendedWaitUntil:
-    visible: "Hino Pentecostal"
-    timeout: 30000
+- assertVisible: "Hino Pentecostal.*"
 - assertVisible: "Apoiar o app.*"
-- assertVisible: "Santo! Santo! Santo!"
-- tapOn: "Santo! Santo! Santo!"
-- assertVisible: "Deus onipotente.*"
+- assertVisible: "Santo! Santo! Santo!.*"
+- tapOn: "Santo! Santo! Santo!.*"
+- assertVisible: ".*Deus onipotente.*"
 - assertVisible: "Apoiar o app.*"
 - back
-- extendedWaitUntil:
-    visible: "Hino Pentecostal"
-    timeout: 30000
+- assertVisible: "Hino Pentecostal.*"
 - tapOn: "Ajustes"
 - assertVisible: "Tema"
 - assertVisible: "Apoiar o app.*"
 - tapOn: "Escuro"
 - tapOn: "Claro"
 - back
-- extendedWaitUntil:
-    visible: "Hino Pentecostal"
-    timeout: 30000
+- assertVisible: "Hino Pentecostal.*"

@@ -1,6 +1,11 @@
 name: Compilar APK (Hino Pentecostal)
 on:
   workflow_dispatch:
+    inputs:
+      publicar_release:
+        description: 'Publicar a release v1.0.2 (so depois dos 10 testes verdes e do espacamento de 90 min)'
+        type: boolean
+        default: false
   workflow_run:
     workflows: ["Teste no emulador (Hino Pentecostal)"]
     types: [completed]
@@ -46,10 +51,10 @@ jobs:
             build.log
           if-no-files-found: ignore
       - name: Publicar APK na Release v1.0.2
-        if: success() && github.event_name == 'workflow_run'
+        if: success() && github.event_name == 'workflow_dispatch' && inputs.publicar_release
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           cp build/app/outputs/flutter-apk/app-release.apk hino-pentecostal-v1.0.2.apk
-          gh release view v1.0.2 >/dev/null 2>&1 || gh release create v1.0.2 --title "Hino Pentecostal v1.0.2 — Hinos e Louvores Offline" --notes "Hino pentecostal gratuito para o culto: hinos e louvores clássicos em português, sem internet, sem propaganda e sem mensalidade, da Império Digital. Busca por número, título ou trecho da letra, letra grande, favoritos e tema escuro. Baixe o APK abaixo e instale no Android. Apoie na campanha única da Império Digital: https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos"
+          gh release view v1.0.2 >/dev/null 2>&1 || gh release create v1.0.2 --title "Hino Pentecostal v1.0.2 — Hinos e Louvores Offline" --notes "Hino pentecostal gratuito para o culto: hinos e louvores clássicos em português, sem internet, sem propaganda e sem mensalidade, da Império Digital. Para quem procura hinos pentecostais e louvores para o culto: busca por número, título ou trecho da letra, letra grande, favoritos, tema claro/escuro e tudo offline e grátis. Baixe o APK abaixo e instale no Android. Apoie na campanha única da Império Digital: https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos"
           gh release upload v1.0.2 hino-pentecostal-v1.0.2.apk --clobber

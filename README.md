@@ -1,6 +1,6 @@
-# Hinário Pentecostal — Hinos e Louvores Offline Grátis 📖👑
+# Hino Pentecostal — Hinos e Louvores Offline Grátis 📖👑
 
-**Hinário pentecostal gratuito no celular: hinos e louvores clássicos em português, com letra grande, sem internet, sem propaganda no meio do culto e sem mensalidade.**
+**Hino pentecostal gratuito no celular: hinos e louvores clássicos em português, com letra grande, sem internet, sem propaganda no meio do culto e sem mensalidade.**
 
 Aplicativo gratuito da **Império Digital**, na linha pentecostal, para igrejas, famílias e quem canta em casa. Para quem procura hinos pentecostais e louvores para o culto com a letra na mão: busque o hino por número, título ou trecho da letra, aumente a letra para enxergar de longe, marque os favoritos do culto e compartilhe no WhatsApp.
 

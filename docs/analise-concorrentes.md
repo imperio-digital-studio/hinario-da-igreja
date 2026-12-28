@@ -1,4 +1,4 @@
-# Análise de concorrentes — Hinário Pentecostal (28/12/2026)
+# Análise de concorrentes — Hino Pentecostal (28/12/2026)
 
 Pesquisa feita antes da reescrita, só como referência de mercado. Nenhum texto, marca, logo, tela ou letra de concorrente foi copiado; a copy é própria, com as palavras que as pessoas buscam ("hinário offline", "hinos sem internet", "letra grande", "sem propaganda").
 

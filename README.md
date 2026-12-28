@@ -1,11 +1,11 @@
-# Hinário da Igreja — Offline 📖👑
+# Hinário Pentecostal — Hinos e Louvores Offline Grátis 📖👑
 
-**Hinos clássicos em português no celular, sem internet, sem propaganda no meio do culto e sem mensalidade.**
+**Hinário pentecostal gratuito no celular: hinos e louvores clássicos em português, com letra grande, sem internet, sem propaganda no meio do culto e sem mensalidade.**
 
-Aplicativo gratuito da **Império Digital** para igrejas, famílias e quem canta em casa: busque o hino por número, título ou trecho da letra, aumente a letra para enxergar de longe, marque os favoritos do culto e compartilhe no WhatsApp.
+Aplicativo gratuito da **Império Digital**, na linha pentecostal, para igrejas, famílias e quem canta em casa. Para quem procura hinos pentecostais e louvores para o culto com a letra na mão: busque o hino por número, título ou trecho da letra, aumente a letra para enxergar de longe, marque os favoritos do culto e compartilhe no WhatsApp.
 
 ⬇️ **Baixar grátis (Android):** https://github.com/imperio-digital-studio/hinario-da-igreja/releases
-❤️ **Apoiar com doação (R$ 5, R$ 10, R$ 15 ou outro valor):** https://www.doativa.com/ajude-a-manter-o-hinario-da-igreja-gratis-sem-propaganda-no-culto
+❤️ **Apoiar com doação (R$ 5, R$ 10, R$ 15 ou outro valor):** https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos
 🌐 **Loja:** https://imperio-digital-studio.github.io/hinario-da-igreja/
 
 ## O que tem dentro
@@ -20,7 +20,7 @@ Aplicativo gratuito da **Império Digital** para igrejas, famílias e quem canta
 
 ## Perguntas frequentes
 
-**É o hinário oficial de alguma igreja?** Não. É uma coletânea de hinos clássicos em domínio público, cantados por muitas denominações. Pequenas diferenças de versão são comuns: confira com o hinário da sua igreja.
+**É o hinário oficial de alguma igreja?** Não. Segue a linha pentecostal, mas é uma coletânea própria de hinos clássicos em domínio público, cantados por muitas denominações; não usa o nome nem o conteúdo de nenhum hinário oficial. Pequenas diferenças de versão são comuns: confira com o hinário da sua igreja.
 
 **Por que não tem todos os hinos do meu hinário?** Porque só incluímos textos que são comprovadamente de domínio público no Brasil, auditados um a um (ver `docs/corpus-dominio-publico.md`). Hinos protegidos por direitos autorais não entram.
 

@@ -1,4 +1,4 @@
-// Hinário Pentecostal — Hinos e Louvores Offline (Império Digital)
+// Hino Pentecostal — Hinos e Louvores Offline (Império Digital)
 // Linha pentecostal: hinos clássicos de culto, letra grande, sem internet.
 // Base de código aberto: Cameroon Hymnal (MIT), reescrito em pt-BR.
 // Sem propaganda, sem assinatura, sem conta: os hinos ficam no aparelho.
@@ -11,7 +11,7 @@ import 'package:url_launcher/url_launcher.dart';
 
 import 'data/hinos.dart';
 
-const String kNomeApp = 'Hinário Pentecostal';
+const String kNomeApp = 'Hino Pentecostal';
 const String kDoacaoUrl =
     'https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos';
 const Color kRoxo = Color(0xFF7C3AED);
@@ -151,7 +151,7 @@ class CartaoDoacao extends StatelessWidget {
                             ?.copyWith(fontWeight: FontWeight.bold)),
                     const Text(
                         'Sem propaganda no culto e sem mensalidade. '
-                        'Se este hinário pentecostal abençoa sua igreja, '
+                        'Se este hino pentecostal abençoa sua igreja, '
                         'doe R\$ 5, R\$ 10 ou R\$ 15 na campanha única '
                         'da Império Digital e mantenha ele grátis para todos. '
                         'Toque aqui ou aponte a câmera para o QR Code.'),
@@ -214,7 +214,7 @@ class _TelaInicialState extends State<TelaInicial> {
         title: const Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('Hinário Pentecostal',
+            Text('Hino Pentecostal',
                 style: TextStyle(fontWeight: FontWeight.bold)),
             Text('Hinos e louvores offline • Império Digital 👑',
                 style: TextStyle(fontSize: 12)),
@@ -358,7 +358,7 @@ class TelaHino extends StatelessWidget {
             icon: const Icon(Icons.share),
             onPressed: () => Share.share(
                 '${hino.numero} - ${hino.titulo}\n\n${hino.letra}\n\n'
-                '— Hinário Pentecostal (hinos e louvores offline, grátis), Império Digital'),
+                '— Hino Pentecostal (hinos e louvores offline, grátis), Império Digital'),
           ),
         ],
       ),
@@ -446,7 +446,7 @@ class TelaAjustes extends StatelessWidget {
           const Divider(),
           const ListTile(
             leading: Text('👑', style: TextStyle(fontSize: 24)),
-            title: Text('Hinário Pentecostal — Império Digital'),
+            title: Text('Hino Pentecostal — Império Digital'),
             subtitle: Text(
                 'Hinos e louvores da linha pentecostal, clássicos em '
                 'domínio público, em português, '

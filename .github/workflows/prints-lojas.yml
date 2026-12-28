@@ -28,8 +28,7 @@ jobs:
           script: |
             adb install -r build/app/outputs/flutter-apk/app-release.apk
             curl -Ls "https://get.maestro.mobile.dev" | bash
-            export PATH="$PATH:$HOME/.maestro/bin"
-            maestro test tool/prints-lojas.yaml
+            export PATH="$PATH:$HOME/.maestro/bin" && maestro test tool/prints-lojas.yaml
             mkdir -p prints-out
             find . "$HOME/.maestro" -name '0[1-4]-*.png' -exec cp -v {} prints-out/ \; 2>/dev/null || true
             ls -la prints-out

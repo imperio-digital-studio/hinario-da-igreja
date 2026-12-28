@@ -65,18 +65,17 @@ jobs:
           disable-animations: true
           script: |
             mkdir -p screenshots
-            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja NOME='Hino Pentecostal' bash tool/teste1-abre-instala.sh
+            APK=build/app/outputs/flutter-apk/app-release.apk PACOTE=br.com.imperiodigital.hinariodaigreja NOME='Hino Pentecostal' bash tool/teste1-abre-instala.sh
             curl -Ls "https://get.maestro.mobile.dev" | bash
-            export PATH="$PATH:$HOME/.maestro/bin"
-            maestro test tool/teste2-telas.yaml
-            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste3-tema-reabrir.sh
-            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste4-celular-fraco.sh
-            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste5-tela-pequena-letra-grande.sh
-            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste6-sem-internet.sh
-            maestro test tool/teste7-salvar-e-conferir.yaml
-            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja PERMISSOES_PERMITIDAS='NENHUMA' bash tool/teste8-permissoes.sh
-            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste9-abertura-e-tamanho.sh
-            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste10-atualiza-e-volta.sh
+            export PATH="$PATH:$HOME/.maestro/bin" && maestro test tool/teste2-telas.yaml
+            PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste3-tema-reabrir.sh
+            PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste4-celular-fraco.sh
+            PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste5-tela-pequena-letra-grande.sh
+            PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste6-sem-internet.sh
+            export PATH="$PATH:$HOME/.maestro/bin" && maestro test tool/teste7-salvar-e-conferir.yaml
+            APK=build/app/outputs/flutter-apk/app-release.apk PACOTE=br.com.imperiodigital.hinariodaigreja PERMISSOES_PERMITIDAS='NENHUMA' bash tool/teste8-permissoes.sh
+            APK=build/app/outputs/flutter-apk/app-release.apk PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste9-abertura-e-tamanho.sh
+            APK=build/app/outputs/flutter-apk/app-release.apk PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste10-atualiza-e-volta.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:

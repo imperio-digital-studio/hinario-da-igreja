@@ -1,17 +1,19 @@
-// Hinário da Igreja — Offline (Império Digital)
+// Hinário Pentecostal — Hinos e Louvores Offline (Império Digital)
+// Linha pentecostal: hinos clássicos de culto, letra grande, sem internet.
 // Base de código aberto: Cameroon Hymnal (MIT), reescrito em pt-BR.
 // Sem propaganda, sem assinatura, sem conta: os hinos ficam no aparelho.
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import 'package:qr_flutter/qr_flutter.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:share_plus/share_plus.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'data/hinos.dart';
 
-const String kNomeApp = 'Hinário da Igreja';
+const String kNomeApp = 'Hinário Pentecostal';
 const String kDoacaoUrl =
-    'https://www.doativa.com/ajude-a-manter-o-hinario-da-igreja-gratis-sem-propaganda-no-culto';
+    'https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos';
 const Color kRoxo = Color(0xFF7C3AED);
 
 class AjustesProvider with ChangeNotifier {
@@ -149,12 +151,26 @@ class CartaoDoacao extends StatelessWidget {
                             ?.copyWith(fontWeight: FontWeight.bold)),
                     const Text(
                         'Sem propaganda no culto e sem mensalidade. '
-                        'Se este hinário abençoa sua igreja, doe R\$ 5, '
-                        'R\$ 10 ou R\$ 15 e mantenha ele grátis para todos.'),
+                        'Se este hinário pentecostal abençoa sua igreja, '
+                        'doe R\$ 5, R\$ 10 ou R\$ 15 na campanha única '
+                        'da Império Digital e mantenha ele grátis para todos. '
+                        'Toque aqui ou aponte a câmera para o QR Code.'),
                   ],
                 ),
               ),
-              const Icon(Icons.chevron_right),
+              const SizedBox(width: 12),
+              Container(
+                padding: const EdgeInsets.all(4),
+                decoration: BoxDecoration(
+                  color: Colors.white,
+                  borderRadius: BorderRadius.circular(8),
+                ),
+                child: QrImageView(
+                  data: kDoacaoUrl,
+                  size: 72,
+                  backgroundColor: Colors.white,
+                ),
+              ),
             ],
           ),
         ),
@@ -198,9 +214,9 @@ class _TelaInicialState extends State<TelaInicial> {
         title: const Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('Hinário da Igreja',
+            Text('Hinário Pentecostal',
                 style: TextStyle(fontWeight: FontWeight.bold)),
-            Text('Offline • Império Digital 👑',
+            Text('Hinos e louvores offline • Império Digital 👑',
                 style: TextStyle(fontSize: 12)),
           ],
         ),
@@ -342,7 +358,7 @@ class TelaHino extends StatelessWidget {
             icon: const Icon(Icons.share),
             onPressed: () => Share.share(
                 '${hino.numero} - ${hino.titulo}\n\n${hino.letra}\n\n'
-                '— Hinário da Igreja (offline, grátis), Império Digital'),
+                '— Hinário Pentecostal (hinos e louvores offline, grátis), Império Digital'),
           ),
         ],
       ),
@@ -430,9 +446,10 @@ class TelaAjustes extends StatelessWidget {
           const Divider(),
           const ListTile(
             leading: Text('👑', style: TextStyle(fontSize: 24)),
-            title: Text('Hinário da Igreja — Império Digital'),
+            title: Text('Hinário Pentecostal — Império Digital'),
             subtitle: Text(
-                'Hinos clássicos em domínio público, em português, '
+                'Hinos e louvores da linha pentecostal, clássicos em '
+                'domínio público, em português, '
                 'sem internet, sem propaganda e sem mensalidade. '
                 'Não é o hinário oficial de nenhuma denominação.'),
           ),

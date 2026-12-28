@@ -72,6 +72,7 @@ jobs:
             PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste4-celular-fraco.sh
             PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste5-tela-pequena-letra-grande.sh
             PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste6-sem-internet.sh
+            adb shell pm clear br.com.imperiodigital.hinariodaigreja; sleep 3; adb shell monkey -p br.com.imperiodigital.hinariodaigreja -c android.intent.category.LAUNCHER 1; sleep 5
             export PATH="$PATH:$HOME/.maestro/bin" && maestro test tool/teste7-salvar-e-conferir.yaml || { mkdir -p screenshots; cp -r $HOME/.maestro/tests screenshots/maestro-debug 2>/dev/null; exit 1; }
             APK=build/app/outputs/flutter-apk/app-release.apk PACOTE=br.com.imperiodigital.hinariodaigreja PERMISSOES_PERMITIDAS='NENHUMA' bash tool/teste8-permissoes.sh
             APK=build/app/outputs/flutter-apk/app-release.apk PACOTE=br.com.imperiodigital.hinariodaigreja bash tool/teste9-abertura-e-tamanho.sh

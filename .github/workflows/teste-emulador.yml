@@ -11,7 +11,7 @@
 #  9) teste9-abertura-e-tamanho.sh      (adb am start -W: tempo de abertura + tamanho do APK)
 # 10) teste10-atualiza-e-volta.sh       (adb: instala por cima, voltar/início/recentes)
 # Todos na MESMA sessão do emulador: generoso no teste, sem deixar a esteira lenta.
-# Trocar Hino Pentecostal/br.com.imperiodigital.hinariodaigreja e os textos do Maestro pelos do app.
+# Trocar nome/pacote e os textos do Maestro pelos do app.
 # Build/release só roda depois deste workflow verde (workflow_run + conclusion success),
 # como já funciona no Hinário Pentecostal. Sem verde, sem download.
 name: Teste no emulador (Hino Pentecostal)

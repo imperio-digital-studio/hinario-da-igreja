@@ -25,7 +25,7 @@ void main() {
       child: const HinarioApp(),
     ));
     await tester.pump();
-    expect(find.text('Hinário Pentecostal'), findsWidgets);
+    expect(find.text('Hino Pentecostal'), findsWidgets);
     expect(find.textContaining('Apoiar o app'), findsOneWidget);
   });
 }

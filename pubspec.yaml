@@ -1,7 +1,7 @@
 name: hinario_da_igreja
-description: "Hinário da Igreja — hinos clássicos em português, offline, sem propaganda e sem mensalidade. Império Digital."
+description: "Hinário Pentecostal — hinos e louvores clássicos em português, offline, letra grande, sem propaganda e sem mensalidade. Império Digital."
 publish_to: 'none'
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.8.1
@@ -10,6 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   provider: ^6.1.5+1
+  qr_flutter: ^4.1.0
   share_plus: ^13.3.1
   shared_preferences: ^2.5.3
   url_launcher: ^6.3.2

@@ -1,4 +1,4 @@
-name: Teste no emulador (Hinário da Igreja)
+name: Teste no emulador (Hinário Pentecostal)
 
 on:
   workflow_dispatch:
@@ -46,8 +46,8 @@ jobs:
           APK=build/app/outputs/flutter-apk/app-release.apk
           AAPT=$(find "$ANDROID_HOME/build-tools" -name aapt | sort | tail -1)
           "$AAPT" dump badging "$APK" | grep -E "package:|application-label:|application:" | tee badging.txt
-          grep -q "application-label:'Hinário da Igreja'" badging.txt
-          grep -qE "application: label='Hinário da Igreja' icon='[^']+'" badging.txt
+          grep -q "application-label:'Hinário Pentecostal'" badging.txt
+          grep -qE "application: label='Hinário Pentecostal' icon='[^']+'" badging.txt
       - name: Ligar KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules

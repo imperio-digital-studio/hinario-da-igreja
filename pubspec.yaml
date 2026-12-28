@@ -1,7 +1,7 @@
 name: hinario_da_igreja
-description: "Hinário Pentecostal — hinos e louvores clássicos em português, offline, letra grande, sem propaganda e sem mensalidade. Império Digital."
+description: "Hino Pentecostal — hinos e louvores clássicos em português, offline, letra grande, sem propaganda e sem mensalidade. Império Digital."
 publish_to: 'none'
-version: 1.0.1+2
+version: 1.0.2+3
 
 environment:
   sdk: ^3.8.1

@@ -224,7 +224,7 @@ class _TelaInicialState extends State<TelaInicial> {
           children: [
             Text('Hino Pentecostal',
                 style: TextStyle(fontWeight: FontWeight.bold)),
-            Text('Hinos pentecostais offline grátis • Império Digital 👑',
+            Text('Hinos pentecostais offline grátis 👑',
                 style: TextStyle(fontSize: 12)),
           ],
         ),

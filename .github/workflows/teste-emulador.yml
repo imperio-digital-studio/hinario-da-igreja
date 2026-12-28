@@ -1,0 +1,81 @@
+name: Teste no emulador (Hinário da Igreja)
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/teste-emulador.yml'
+      - 'lib/**'
+      - 'android/**'
+      - 'pubspec.yaml'
+      - 'tool/teste_emulador.sh'
+      - 'test/**'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: teste-emulador
+  cancel-in-progress: true
+
+jobs:
+  emulador:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.50.0'
+          channel: stable
+          cache: true
+      - run: flutter pub get
+      - name: Analise estatica e testes unitarios
+        run: |
+          flutter analyze --no-fatal-infos --no-fatal-warnings
+          flutter test
+      - name: Compilar APK release
+        run: flutter build apk --release
+      - name: Conferir icone e nome no APK
+        run: |
+          APK=build/app/outputs/flutter-apk/app-release.apk
+          AAPT=$(find "$ANDROID_HOME/build-tools" -name aapt | sort | tail -1)
+          "$AAPT" dump badging "$APK" | grep -E "package:|application-label:|application:" | tee badging.txt
+          grep -q "application-label:'Hinário da Igreja'" badging.txt
+          grep -qE "application: label='Hinário da Igreja' icon='[^']+'" badging.txt
+      - name: Ligar KVM
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules
+          sudo udevadm trigger --name-match=kvm
+      - name: Instalar, abrir e testar no emulador
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          profile: pixel_6
+          disable-animations: true
+          script: bash tool/teste_emulador.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prova-teste-emulador
+          path: |
+            badging.txt
+            launcher.txt
+            pid.txt
+            resumed.txt
+            textos-inicial.txt
+            traducao.txt
+            ui-inicial.xml
+            ui-escuro.xml
+            tela-inicial-claro.png
+            tela-inicial-escuro.png
+            crash.txt
+            resultado.txt
+          if-no-files-found: ignore

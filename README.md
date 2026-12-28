@@ -1,106 +1,35 @@
+# Hinário da Igreja — Offline 📖👑
 
+**Hinos clássicos em português no celular, sem internet, sem propaganda no meio do culto e sem mensalidade.**
 
-#Hymnal App
+Aplicativo gratuito da **Império Digital** para igrejas, famílias e quem canta em casa: busque o hino por número, título ou trecho da letra, aumente a letra para enxergar de longe, marque os favoritos do culto e compartilhe no WhatsApp.
 
-<p align="center">
-  <!-- IMPORTANT: Replace this with the actual path to your app icon in your repository -->
-  <img src="assets/images/logo.png" alt="Cameroon Hymnal App Icon" width="150"/>
-</p>
+⬇️ **Baixar grátis (Android):** https://github.com/imperio-digital-studio/hinario-da-igreja/releases
+❤️ **Apoiar com doação (R$ 5, R$ 10, R$ 15 ou outro valor):** https://www.doativa.com/ajude-a-manter-o-hinario-da-igreja-gratis-sem-propaganda-no-culto
+🌐 **Loja:** https://imperio-digital-studio.github.io/hinario-da-igreja/
 
-<p align="center">
-  <strong>Your digital companion for Catholic worship in Cameroon. Can be customized for other hymns</strong>
-</p>
+## O que tem dentro
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.hymnal.cameroon"><img src="https://img.shields.io/badge/Google_Play-Download-brightgreen.svg" alt="Get it on Google Play"></a>
-  <a href="https://apps.apple.com/us/app/cameroon-hymnal/id6762371454"><img src="https://img.shields.io/badge/App_Store-Download-blue.svg" alt="Download on the App Store"></a>
- 
-  <img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT">
-</p>
+- 📚 Hinos clássicos em **domínio público** em português (autores como Lutero, Isaac Watts, Charles Wesley e Sarah Kalley), com a fonte de cada texto registrada no app
+- 🔍 Busca por **número, título ou trecho da letra**, com ou sem acento
+- ❤️ **Favoritos** para montar a lista do culto
+- 🔠 **Letra grande ajustável**, fonte confortável para leitura
+- 🌙 Tema **claro, escuro e automático** (culto à noite sem ofuscar)
+- 📴 **100% offline**: os hinos ficam no aparelho, funciona onde não há sinal
+- 🚫 **Sem propaganda, sem assinatura, sem conta e sem rastreamento** — doar é opcional e nunca trava nenhuma função
 
+## Perguntas frequentes
 
-## 📖 About The App
+**É o hinário oficial de alguma igreja?** Não. É uma coletânea de hinos clássicos em domínio público, cantados por muitas denominações. Pequenas diferenças de versão são comuns: confira com o hinário da sua igreja.
 
-The Hymnal app is a modern, feature-rich, and easy-to-use digital version of the official Catholic hymnal authorized by the Bishops of the Bamenda Ecclesiastical Province. Built with Flutter, this app provides a seamless and customizable experience for the faithful, allowing for easy access to the complete collection of hymns for Mass, liturgical seasons, and personal devotion.
+**Por que não tem todos os hinos do meu hinário?** Porque só incluímos textos que são comprovadamente de domínio público no Brasil, auditados um a um (ver `docs/corpus-dominio-publico.md`). Hinos protegidos por direitos autorais não entram.
 
-Our goal is to foster "religious singing by the people" and encourage active participation in worship, all from the convenience of your mobile device.
+**É grátis mesmo?** Sim. Se ele abençoa sua igreja, uma doação de R$ 5, R$ 10 ou R$ 15 mantém o projeto vivo e grátis para todos.
 
-## ✨ Features
+## Código aberto e créditos
 
--   **📚 Complete Hymnal:** Access all hymns, neatly organized into their official categories (Entrance, Offertory, Communion, Our Lady, etc.).
--   **🔍 Powerful Search:** Instantly find any hymn by searching for its **title** or **number**. The list updates in real-time as you type.
--   **❤️ Favorites:** Mark your most-loved hymns with a single tap for quick and easy access from a dedicated Favorites tab.
--   **🎨 Customizable Experience:** Tailor the app to your reading comfort with our settings panel:
-    -   **Light & Dark Mode:** Switch between a beautiful light theme and a battery-saving, eye-friendly dark theme. Your choice is saved automatically.
-    -   **Adjustable Fonts:** Independently change the **font size** and **font family** for both hymn titles and lyrics.
--   **✨ Modern & Clean UI:** A beautiful and intuitive interface built with Material 3, ensuring a pleasant user experience.
--   **🔐 Offline Access:** All hymns are stored on your device, so you can access them anytime, anywhere, even without an internet connection.
+Base de código aberto [Cameroon Hymnal](https://github.com/marietta-a/cameroon-hymnal) (licença MIT), reescrito em português brasileiro pela Império Digital: nome, ícone, textos, categorias e corpus próprios; propaganda, assinatura e dependências proprietárias removidas. Os hinos camaroneses do original **não** foram usados. Fontes Lato e Merriweather sob licença OFL. Ver `NOTICE.md`.
 
-## 📸 Screenshots
+## Para desenvolvedores
 
-<!-- IMPORTANT: Replace these placeholder image links with actual paths to your screenshots in your repository -->
-| **Home Screen**                                      | **Appearance Customization**                                       | 
-| :----------------------------------------------------------- | :---------------------------------------------------- | 
-| ![Home Screen](assets/screenshots/1.jpg?raw=true "Home Screen") | ![Detail Screen](assets/screenshots/2.jpg?raw=true "Hymn Detail")
-
-| **Gamification**                                            |
-| :-------------------------------------------------------|
-| ![Game](assets/screenshots/3.jpg?raw=true "Search Feature") 
-
-## ⬇️ Download
-
-Get the latest version of the Cameroon Hymnal app from the Google Play Store.
-
-<a href="https://play.google.com/store/apps/details?id=com.hymnal.cameroon">
-  <img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" width="200"/>
-</a>
-
-  <a href="https://apps.apple.com/us/app/cameroon-hymnal/id6762371454"><img src="https://img.shields.io/badge/App_Store-Download-blue.svg" alt="Download on the App Store" width="200"></a>
-
-## 🛠️ Built With
-
--   **Framework:** [Flutter](https://flutter.dev/)
--   **Language:** [Dart](https://dart.dev/)
--   **State Management:** [Provider](https://pub.dev/packages/provider)
--   **Local Storage:** [shared_preferences](https://pub.dev/packages/shared_preferences)
--   **UI:** Material 3, [google_fonts](https://pub.dev/packages/google_fonts)
--   **Functionality:** [share_plus](https://pub.dev/packages/share_plus)
-
-## 🚀 Getting Started (For Developers)
-
-To get a local copy up and running, follow these simple steps.
-
-### Prerequisites
-
--   You must have [Flutter](https://flutter.dev/docs/get-started/install) installed on your machine.
-
-### Installation
-
-1. Fork the repo
-   
-2. Clone the repo
-    ```sh
-    git clone https://github.com/your-username/hymnal.git
-    ```
-3.  Navigate to the project directory
-    ```sh
-    cd hymnal
-    ```
-4.  Install dependencies
-    ```sh
-    flutter pub get
-    ```
-5.  Run the app
-    ```sh
-    flutter run
-    ```
-
-## 📜 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
-
----
-
-<p align="center">
-  Made with ❤️ for the community.
-</p>
+Flutter. `flutter pub get && flutter test && flutter build apk --release`. O APK oficial é compilado no GitHub Actions e só é publicado depois do teste em emulador Android (instala, abre, confere ícone, português, tema escuro e área de doação).

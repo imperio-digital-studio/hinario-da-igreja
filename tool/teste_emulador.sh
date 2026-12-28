@@ -26,7 +26,7 @@ if grep -qiE 'Cameroon|Hymnal|Entrance|Offertory|Favorites' textos-inicial.txt; 
   exit 17
 fi
 grep -qi 'Apoiar o app' textos-inicial.txt || { echo "SEM AREA DE DOACAO NA INICIAL" | tee doacao.txt; exit 18; }
-grep -qi 'Hinário da Igreja' textos-inicial.txt || { echo "SEM NOME PT-BR" | tee traducao.txt; exit 19; }
+grep -qi 'Hinário Pentecostal' textos-inicial.txt || { echo "SEM NOME PT-BR" | tee traducao.txt; exit 19; }
 echo "pt-BR e doacao conferidos" | tee traducao.txt
 adb logcat -d > logcat.txt
 grep -iE "FATAL EXCEPTION" logcat.txt > crash.txt || true

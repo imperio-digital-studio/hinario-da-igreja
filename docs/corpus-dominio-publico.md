@@ -1,4 +1,4 @@
-# Auditoria de domínio público — Hinário da Igreja (corpus inicial)
+# Auditoria de domínio público — Hinário Pentecostal (corpus inicial)
 
 Critério usado: só entrou hino em que **autor e tradutor/adaptador da versão em português** faleceram há mais de 70 anos (corte prático: nenhum falecido depois de 1955), ou texto português de edição do século XIX (Salmos e Hinos, 1ª edição brasileira de 1861, organizado por Robert Reid Kalley, 1809-1888, e Sarah Poulton Kalley, 1825-1907). Ortografia atualizada; seleção de 2 a 4 estrofes por hino; refrão marcado quando existe. Revisões modernas de hinários (ex.: revisão de Salmos e Hinos de 1948/1975, Hinário para o Culto Cristão, Novo Cântico) **não** foram usadas como fonte de texto novo — o corpus segue as versões tradicionais antigas.
 

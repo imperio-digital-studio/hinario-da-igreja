@@ -1,0 +1,14 @@
+# TESTE 7 — Salvar favorito, fechar e conferir (Maestro) — Hino Pentecostal
+appId: br.com.imperiodigital.hinariodaigreja
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Santo! Santo! Santo!"
+- tapOn: "Santo! Santo! Santo!"
+- tapOn: "Favoritar"
+- back
+- stopApp
+- launchApp
+- assertVisible: "Hino Pentecostal"
+- tapOn: "Favoritos"
+- assertVisible: "Santo! Santo! Santo!"

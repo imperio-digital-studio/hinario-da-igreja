@@ -211,12 +211,20 @@ class _TelaInicialState extends State<TelaInicial> {
     final lista = _filtrados;
     return Scaffold(
       appBar: AppBar(
+        leading: Padding(
+          padding: const EdgeInsets.all(8),
+          child: ClipRRect(
+            borderRadius: BorderRadius.circular(8),
+            child: Image.asset('assets/branding/icon-1024.png',
+                semanticLabel: 'Logo da Império Digital'),
+          ),
+        ),
         title: const Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
             Text('Hino Pentecostal',
                 style: TextStyle(fontWeight: FontWeight.bold)),
-            Text('Hinos e louvores offline • Império Digital 👑',
+            Text('Hinos pentecostais offline grátis • Império Digital 👑',
                 style: TextStyle(fontSize: 12)),
           ],
         ),
@@ -444,8 +452,14 @@ class TelaAjustes extends StatelessWidget {
             onChanged: ajustes.definirTamanho,
           ),
           const Divider(),
-          const ListTile(
-            leading: Text('👑', style: TextStyle(fontSize: 24)),
+          ListTile(
+            leading: ClipRRect(
+              borderRadius: BorderRadius.circular(8),
+              child: Image.asset('assets/branding/icon-1024.png',
+                  width: 40,
+                  height: 40,
+                  semanticLabel: 'Logo da Império Digital'),
+            ),
             title: Text('Hino Pentecostal — Império Digital'),
             subtitle: Text(
                 'Hinos e louvores da linha pentecostal, clássicos em '

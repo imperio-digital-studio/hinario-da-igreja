@@ -1,5 +1,20 @@
+# Modelo Império Digital — copiar para .github/workflows/teste-emulador.yml do app
+# DEZ testes diferentes, ferramentas diferentes (ordem do Riva 28/12/2026, ampliado no mesmo dia):
+#  1) teste1-abre-instala.sh            (adb+aapt: instala, ícone/nome, abre e fica vivo)
+#  2) teste2-telas.yaml                 (Maestro: clica nas telas principais, doação visível)
+#  3) teste3-tema-reabrir.sh            (adb uimode+monkey: tema, reabre, gira, 300 toques)
+#  4) teste4-celular-fraco.sh           (adb: pouca memória, app morto e reaberto)
+#  5) teste5-tela-pequena-letra-grande.sh (adb wm: tela 720x1280 + fonte 1.3x, print)
+#  6) teste6-sem-internet.sh            (adb: modo avião, abre offline)
+#  7) teste7-salvar-e-conferir.yaml     (Maestro: salva, fecha, reabre, dado continua)
+#  8) teste8-permissoes.sh              (aapt+pm revoke: permissão extra reprova, negado não quebra)
+#  9) teste9-abertura-e-tamanho.sh      (adb am start -W: tempo de abertura + tamanho do APK)
+# 10) teste10-atualiza-e-volta.sh       (adb: instala por cima, voltar/início/recentes)
+# Todos na MESMA sessão do emulador: generoso no teste, sem deixar a esteira lenta.
+# Trocar Hino Pentecostal/br.com.imperiodigital.hinariodaigreja e os textos do Maestro pelos do app.
+# Build/release só roda depois deste workflow verde (workflow_run + conclusion success),
+# como já funciona no Hinário Pentecostal. Sem verde, sem download.
 name: Teste no emulador (Hino Pentecostal)
-
 on:
   workflow_dispatch:
   push:
@@ -8,17 +23,15 @@ on:
       - '.github/workflows/teste-emulador.yml'
       - 'lib/**'
       - 'android/**'
+      - 'assets/**'
       - 'pubspec.yaml'
-      - 'tool/teste_emulador.sh'
+      - 'tool/**'
       - 'test/**'
-
 permissions:
   contents: read
-
 concurrency:
   group: teste-emulador
   cancel-in-progress: true
-
 jobs:
   emulador:
     runs-on: ubuntu-latest
@@ -26,56 +39,50 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '21'
+        with: {distribution: temurin, java-version: '21'}
       - uses: subosito/flutter-action@v2
-        with:
-          flutter-version: '3.50.0'
-          channel: stable
-          cache: true
+        with: {flutter-version: '3.50.0', channel: stable, cache: true}
       - run: flutter pub get
-      - name: Analise estatica e testes unitarios
-        run: |
+      - run: |
           flutter analyze --no-fatal-infos --no-fatal-warnings
           flutter test
-      - name: Compilar APK release
-        run: flutter build apk --release
-      - name: Conferir icone e nome no APK
+      - run: flutter build apk --release
+      - name: Conferir ícone e nome no APK
         run: |
           APK=build/app/outputs/flutter-apk/app-release.apk
           AAPT=$(find "$ANDROID_HOME/build-tools" -name aapt | sort | tail -1)
-          "$AAPT" dump badging "$APK" | grep -E "package:|application-label:|application:" | tee badging.txt
+          "$AAPT" dump badging "$APK" | tee badging.txt
           grep -q "application-label:'Hino Pentecostal'" badging.txt
-          grep -qE "application: label='Hino Pentecostal' icon='[^']+'" badging.txt
       - name: Ligar KVM
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
-          sudo udevadm control --reload-rules
-          sudo udevadm trigger --name-match=kvm
-      - name: Instalar, abrir e testar no emulador
-        uses: reactivecircus/android-emulator-runner@v2
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - uses: reactivecircus/android-emulator-runner@v2
         with:
           api-level: 34
           arch: x86_64
           profile: pixel_6
           disable-animations: true
-          script: bash tool/teste_emulador.sh
+          script: |
+            mkdir -p screenshots
+            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja NOME='Hino Pentecostal' bash tool/teste1-abre-instala.sh
+            curl -Ls "https://get.maestro.mobile.dev" | bash
+            export PATH="$PATH:$HOME/.maestro/bin"
+            maestro test tool/teste2-telas.yaml
+            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste3-tema-reabrir.sh
+            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste4-celular-fraco.sh
+            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste5-tela-pequena-letra-grande.sh
+            br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste6-sem-internet.sh
+            maestro test tool/teste7-salvar-e-conferir.yaml
+            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja PERMISSOES_PERMITIDAS='NENHUMA' bash tool/teste8-permissoes.sh
+            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste9-abertura-e-tamanho.sh
+            APK=build/app/outputs/flutter-apk/app-release.apk br.com.imperiodigital.hinariodaigreja=br.com.imperiodigital.hinariodaigreja bash tool/teste10-atualiza-e-volta.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: prova-teste-emulador
           path: |
+            screenshots/**
             badging.txt
-            launcher.txt
-            pid.txt
-            resumed.txt
-            textos-inicial.txt
-            traducao.txt
-            ui-inicial.xml
-            ui-escuro.xml
-            tela-inicial-claro.png
-            tela-inicial-escuro.png
-            crash.txt
-            resultado.txt
+            permissoes.txt
           if-no-files-found: ignore

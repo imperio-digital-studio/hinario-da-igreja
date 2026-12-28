@@ -27,5 +27,6 @@ void main() {
     await tester.pump();
     expect(find.text('Hino Pentecostal'), findsWidgets);
     expect(find.textContaining('Apoiar o app'), findsOneWidget);
+    expect(find.bySemanticsLabel('Logo da Império Digital'), findsWidgets);
   });
 }

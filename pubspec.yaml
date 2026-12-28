@@ -1,5 +1,5 @@
 name: hinario_da_igreja
-description: "Hino Pentecostal — hinos e louvores clássicos em português, offline, letra grande, sem propaganda e sem mensalidade. Império Digital."
+description: "Hino Pentecostal — hinos pentecostais e louvores clássicos em português, offline e grátis, letra grande, sem propaganda e sem mensalidade. Império Digital."
 publish_to: 'none'
 version: 1.0.2+3
 
@@ -22,6 +22,8 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
+  assets:
+    - assets/branding/icon-1024.png
   fonts:
   - family: Lato
     fonts:

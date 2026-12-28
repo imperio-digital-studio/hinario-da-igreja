@@ -1,6 +1,6 @@
 # Hino Pentecostal — Hinos e Louvores Offline Grátis (Império Digital)
 
-> Hino pentecostal: aplicativo Android gratuito de hinos e louvores clássicos em português para o culto, letra grande, 100% offline (sem internet), sem propaganda e sem mensalidade, da Império Digital. Para quem busca hinos pentecostais, louvores e letra dos hinos no celular.
+> Hino pentecostal: aplicativo Android gratuito de hinos e louvores clássicos em português para o culto, letra grande, 100% offline (sem internet), sem propaganda e sem mensalidade, da Império Digital. Para quem busca hinos pentecostais, corinhos, louvores e letra dos hinos no celular (acervo de clássicos em domínio público; não promete corinhos nem hinário oficial).
 
 - Baixar (APK Android): https://github.com/imperio-digital-studio/hinario-da-igreja/releases
 - Loja: https://imperio-digital-studio.github.io/hinario-da-igreja/
@@ -8,3 +8,10 @@
 - Código-fonte (MIT, base Cameroon Hymnal): https://github.com/imperio-digital-studio/hinario-da-igreja
 
 Recursos: busca por número, título ou trecho da letra (com ou sem acento); favoritos; letra grande ajustável; tema claro, escuro e automático; compartilhar no WhatsApp; sem conta e sem rastreamento. Corpus apenas de hinos em domínio público auditados um a um. Linha pentecostal, sem ser o hinário oficial de nenhuma denominação e sem usar nome de hinário oficial. Doação pela campanha única da Império Digital, com QR Code dentro do app.
+
+## Achado fácil: hino pentecostal, hinos e louvores sem internet
+
+Procurando **hino pentecostal** grátis no celular? Aqui estão **hinos e
+louvores** clássicos em português, com **letra grande**, **sem internet** e
+**sem propaganda** no meio do culto: dá para **buscar por número título ou
+trecho**, marcar os **favoritos do culto** e **compartilhar no WhatsApp**.

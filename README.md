@@ -2,7 +2,7 @@
 
 **Hino pentecostal gratuito no celular: hinos e louvores clássicos em português, com letra grande, sem internet, sem propaganda no meio do culto e sem mensalidade.**
 
-Aplicativo gratuito da **Império Digital**, na linha pentecostal, para igrejas, famílias e quem canta em casa. Para quem procura hinos pentecostais e louvores para o culto com a letra na mão: busque o hino por número, título ou trecho da letra, aumente a letra para enxergar de longe, marque os favoritos do culto e compartilhe no WhatsApp.
+Aplicativo gratuito da **Império Digital**, na linha pentecostal, para igrejas, famílias e quem canta em casa. Para quem procura hinos pentecostais, corinhos e louvores para o culto com a letra na mão (aqui são os hinos clássicos em domínio público, sem prometer corinhos nem hinário oficial): busque o hino por número, título ou trecho da letra, aumente a letra para enxergar de longe, marque os favoritos do culto e compartilhe no WhatsApp.
 
 ⬇️ **Baixar grátis (Android):** https://github.com/imperio-digital-studio/hinario-da-igreja/releases
 ❤️ **Apoiar com doação (R$ 5, R$ 10, R$ 15 ou outro valor):** https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos
@@ -24,6 +24,8 @@ Aplicativo gratuito da **Império Digital**, na linha pentecostal, para igrejas,
 
 **Por que não tem todos os hinos do meu hinário?** Porque só incluímos textos que são comprovadamente de domínio público no Brasil, auditados um a um (ver `docs/corpus-dominio-publico.md`). Hinos protegidos por direitos autorais não entram.
 
+**Tem corinhos?** Não prometemos corinhos: o acervo é de hinos clássicos em domínio público auditados um a um, na linha pentecostal.
+
 **É grátis mesmo?** Sim. Se ele abençoa sua igreja, uma doação de R$ 5, R$ 10 ou R$ 15 mantém o projeto vivo e grátis para todos.
 
 ## Código aberto e créditos
@@ -32,4 +34,11 @@ Base de código aberto [Cameroon Hymnal](https://github.com/marietta-a/cameroon-
 
 ## Para desenvolvedores
 
-Flutter. `flutter pub get && flutter test && flutter build apk --release`. O APK oficial é compilado no GitHub Actions e só é publicado depois do teste em emulador Android (instala, abre, confere ícone, português, tema escuro e área de doação).
+Flutter. `flutter pub get && flutter test && flutter build apk --release`. O APK oficial é compilado no GitHub Actions e só é publicado depois dos 10 testes da esteira em emulador Android verdes (instala/abre, telas, tema, celular fraco, tela pequena com letra grande, sem internet, salvar favorito, permissões, abertura/tamanho e atualizar por cima).
+
+## Achado fácil: hino pentecostal, hinos e louvores sem internet
+
+Procurando **hino pentecostal** grátis no celular? Aqui estão **hinos e
+louvores** clássicos em português, com **letra grande**, **sem internet** e
+**sem propaganda** no meio do culto: dá para **buscar por número título ou
+trecho**, marcar os **favoritos do culto** e **compartilhar no WhatsApp**.

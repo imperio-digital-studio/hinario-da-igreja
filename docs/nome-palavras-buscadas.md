@@ -26,7 +26,7 @@ descrições dos apps/páginas que o público encontra:
 
 - **App: Hino Pentecostal** (palavra buscada + linha pentecostal pedida
   pelo Riva).
-- **Loja/subtítulo: "Hinos e Louvores Offline Grátis"**, com "letra grande"
+- **Loja/subtítulo: "Hinos pentecostais e louvores offline grátis, com letra grande"**, com "corinhos" citado com honestidade (sem prometer corinhos no acervo), "letra grande"
   e "sem internet" na descrição — as demais palavras buscadas vão para os
   textos, em linguagem simples para leigo.
 - Marca **Império Digital** mantida; endereço do repositório/loja e

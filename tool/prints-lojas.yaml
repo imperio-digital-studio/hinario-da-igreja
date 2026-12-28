@@ -1,0 +1,21 @@
+# Prints reais para as lojas (Uptodown/APKPure) — Hino Pentecostal
+# Rodado no emulador do GitHub Actions por .github/workflows/prints-lojas.yml
+appId: br.com.imperiodigital.hinariodaigreja
+---
+- launchApp:
+    clearState: true
+- assertVisible: "Hino Pentecostal.*"
+- assertVisible: ".*Santo! Santo! Santo!.*"
+- takeScreenshot: 01-inicio
+- tapOn: ".*Santo! Santo! Santo!.*"
+- assertVisible: ".*Deus onipotente.*"
+- takeScreenshot: 02-letra-do-hino
+- back
+- assertVisible: "Hino Pentecostal.*"
+- tapOn: "Ajustes"
+- assertVisible: "Tema.*"
+- takeScreenshot: 03-ajustes
+- tapOn: "Escuro"
+- back
+- assertVisible: "Hino Pentecostal.*"
+- takeScreenshot: 04-inicio-escuro

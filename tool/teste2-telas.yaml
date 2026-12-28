@@ -4,16 +4,16 @@ appId: br.com.imperiodigital.hinariodaigreja
 - launchApp:
     clearState: true
 - assertVisible: "Hino Pentecostal.*"
-- assertVisible: "Apoiar o app.*"
-- assertVisible: "Santo! Santo! Santo!.*"
-- tapOn: "Santo! Santo! Santo!.*"
+- assertVisible: ".*Apoiar o app.*"
+- assertVisible: ".*Santo! Santo! Santo!.*"
+- tapOn: ".*Santo! Santo! Santo!.*"
 - assertVisible: ".*Deus onipotente.*"
-- assertVisible: "Apoiar o app.*"
+- assertVisible: ".*Apoiar o app.*"
 - back
 - assertVisible: "Hino Pentecostal.*"
 - tapOn: "Ajustes"
-- assertVisible: "Tema"
-- assertVisible: "Apoiar o app.*"
+- assertVisible: "Tema.*"
+- assertVisible: ".*Apoiar o app.*"
 - tapOn: "Escuro"
 - tapOn: "Claro"
 - back

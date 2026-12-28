@@ -1,8 +1,8 @@
-name: Compilar APK (Hinário Pentecostal)
+name: Compilar APK (Hino Pentecostal)
 on:
   workflow_dispatch:
   workflow_run:
-    workflows: ["Teste no emulador (Hinário Pentecostal)"]
+    workflows: ["Teste no emulador (Hino Pentecostal)"]
     types: [completed]
     branches: [main]
 concurrency:
@@ -45,11 +45,11 @@ jobs:
             build/app/outputs/flutter-apk/app-release.apk
             build.log
           if-no-files-found: ignore
-      - name: Publicar APK na Release v1.0.1
+      - name: Publicar APK na Release v1.0.2
         if: success() && github.event_name == 'workflow_run'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          cp build/app/outputs/flutter-apk/app-release.apk hinario-pentecostal-v1.0.1.apk
-          gh release view v1.0.1 >/dev/null 2>&1 || gh release create v1.0.1 --title "Hinário Pentecostal v1.0.1 — Hinos e Louvores Offline" --notes "Hinário pentecostal gratuito para o culto: hinos e louvores clássicos em português, sem internet, sem propaganda e sem mensalidade, da Império Digital. Busca por número, título ou trecho da letra, letra grande, favoritos e tema escuro. Baixe o APK abaixo e instale no Android. Apoie na campanha única da Império Digital: https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos"
-          gh release upload v1.0.1 hinario-pentecostal-v1.0.1.apk --clobber
+          cp build/app/outputs/flutter-apk/app-release.apk hino-pentecostal-v1.0.2.apk
+          gh release view v1.0.2 >/dev/null 2>&1 || gh release create v1.0.2 --title "Hino Pentecostal v1.0.2 — Hinos e Louvores Offline" --notes "Hino pentecostal gratuito para o culto: hinos e louvores clássicos em português, sem internet, sem propaganda e sem mensalidade, da Império Digital. Busca por número, título ou trecho da letra, letra grande, favoritos e tema escuro. Baixe o APK abaixo e instale no Android. Apoie na campanha única da Império Digital: https://www.doativa.com/ajude-a-manter-o-orcamento-rapido-gratis-para-autonomos"
+          gh release upload v1.0.2 hino-pentecostal-v1.0.2.apk --clobber

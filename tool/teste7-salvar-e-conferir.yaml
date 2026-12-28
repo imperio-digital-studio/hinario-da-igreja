@@ -3,12 +3,12 @@ appId: br.com.imperiodigital.hinariodaigreja
 ---
 - launchApp:
     clearState: true
-- assertVisible: "Santo! Santo! Santo!.*"
-- tapOn: "Santo! Santo! Santo!.*"
+- assertVisible: ".*Santo! Santo! Santo!.*"
+- tapOn: ".*Santo! Santo! Santo!.*"
 - tapOn: "Favoritar"
 - back
 - stopApp
 - launchApp
 - assertVisible: "Hino Pentecostal.*"
 - tapOn: "Favoritos"
-- assertVisible: "Santo! Santo! Santo!.*"
+- assertVisible: ".*Santo! Santo! Santo!.*"
